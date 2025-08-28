@@ -25,5 +25,6 @@ Controller="*res://script/controller.gd"
 
 [rendering]
 
-renderer/rendering_method.mobile="forward_plus"
-renderer/rendering_method.web="forward_plus"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.423651, 0.423651, 0.423651, 1)
