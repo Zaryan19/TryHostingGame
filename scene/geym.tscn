@@ -347,7 +347,7 @@ tile_set = SubResource("TileSet_fmo3u")
 
 [node name="player" type="CharacterBody2D" parent="."]
 texture_filter = 5
-position = Vector2(1832, 14)
+position = Vector2(244, 429)
 scale = Vector2(0.6, 0.6)
 script = ExtResource("1_d7dxj")
 
